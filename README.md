@@ -1,25 +1,15 @@
-# Hello, I'm Lior! 👋
+# Hi, I'm Lior
 
-I'm a passionate software developer with a strong foundation in Computer Science. Currently, I work as a backend developer and love tackling new challenges and learning new technologies. When I'm not coding, I enjoy connecting with nature and exploring the world of the spirit through meditation and Vipassana.
+Software Engineer | Building AI Agents in Production
 
-## 🚀 My Tech Stack
+I work on backend systems in C# and .NET, mostly around LLMs and AI agents. I live in Tel Aviv.
 
-- **Languages:** Java, .NET, JavaScript, React.js, Python
-- **Microservices:** I specialize in developing microservices using Docker, both on Linux and Windows environments.
+[McpProbe](https://github.com/ShmueLior/mcpprobe) is a test kit I wrote for .NET MCP servers. It hosts a server in memory, has MCP-aware assertions, catches breaking changes with tool-schema snapshots, ships lint rules, and has a CLI you can run in CI. It's on NuGet as [McpProbe](https://www.nuget.org/packages/McpProbe) and [McpProbe.Cli](https://www.nuget.org/packages/McpProbe.Cli), currently 0.5.0-preview.
 
-## 🌱 What I'm Currently Up To
+I've had PRs merged in [coverlet](https://github.com/coverlet-coverage/coverlet/pull/2076) ([#2102](https://github.com/coverlet-coverage/coverlet/pull/2102)), [dotnet/extensions](https://github.com/dotnet/extensions/pull/7953), and [markdig](https://github.com/xoofx/markdig/pull/978). I also have open PRs on the [MCP C# SDK](https://github.com/modelcontextprotocol/csharp-sdk/pull/2025) and [StackExchange.Redis](https://github.com/seredis/StackExchange.Redis/pull/3381).
 
-- 🌟 Always eager to learn and embrace new technologies and concepts.
-- 💆‍♂️ Practicing meditation and Vipassana to align with my inner self.
-- 🌍 Exploring the beauty of nature and the world around us.
+The tools I use day to day: C# / .NET, Angular, OpenAI, Redis, MSSQL, MongoDB, Azure (including KQL), Grafana, Azure DevOps, and Kubernetes / Rancher.
 
-## 💬 Get in Touch
+I'm on [LinkedIn](https://www.linkedin.com/in/lior-shmueli/).
 
-- Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/lior-shmueli/).
-- Let's code and learn together! You can also reach out to me via [email](mailto:shmueli220@gmail.com).
-
-## 📈 GitHub Stats
-
-[![Lior's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ShmueLior&show_icons=true&theme=dark)](https://github.com/ShmueLior)
-
-Thanks for visiting my GitHub profile! Feel free to explore my repositories and collaborate on exciting projects. Let's create something amazing together! 🚀
+When I'm not at a keyboard I go outside, or sit for a bit of meditation.
